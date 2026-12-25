@@ -1,0 +1,375 @@
+/* 
+Desktop
+   */
+
+.menu-icon,
+#mobile-menu {
+  display: none;
+}
+
+/*
+Below 1280px
+ */
+
+@media screen and (max-width: 1280px) {
+  .nav-links,
+  .nav-btn {
+    display: none;
+  }
+
+  .menu-icon {
+    display: block;
+    color: black;
+    font-size: 20px;
+    padding: 6px 10px;
+    border: 2px solid black;
+    border-radius: 4px;
+    box-shadow: 3px 3px 0 black;
+  }
+
+  #mobile-menu {
+    display: block;
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: auto;
+    width: 100%;
+    max-width: 360px;
+    padding: 24px;
+    background-color: white;
+    border-left: 3px solid black;
+    z-index: 1000;
+    transform: translateX(100%);
+    transition: transform 0.3s;
+  }
+
+  #mobile-menu:target {
+    transform: translateX(0);
+  }
+
+  .menu-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 16px;
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+  }
+
+  .menu-head h4 {
+    font-size: 24px;
+    font-weight: 900;
+  }
+
+  .menu-close {
+    color: black;
+    font-size: 22px;
+    padding: 6px 12px;
+    border: 2px solid black;
+  }
+
+  .menu-links {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding-block: 32px;
+  }
+
+  .menu-links a {
+    color: black;
+    font-size: 18px;
+    font-weight: 700;
+  }
+
+  .menu-btn {
+    display: block;
+    text-align: center;
+    background-color: #ffd15b;
+    color: black;
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .navbar {
+    padding-inline: 16px;
+  }
+
+  .navbar .logo {
+    font-size: 22px;
+  }
+
+  .author-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+  }
+
+  .author-card {
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: 48%;
+  }
+
+  .article-img {
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: 38%;
+    max-width: 38%;
+  }
+
+  .article-img img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .article-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 0;
+  }
+
+  .article-meta span {
+    box-sizing: border-box;
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: 50%;
+    padding-right: 6px;
+    min-width: 0;
+    font-size: 12px;
+  }
+
+  .article-meta span i {
+    margin-right: 4px;
+    flex-shrink: 0;
+  }
+}
+
+/* 
+  Below 1024px
+   */
+
+@media screen and (max-width: 1024px) {
+  .container {
+    width: 92%;
+  }
+
+  .articles-layout,
+  .hero-content,
+  .community-layout,
+  .footer-layout,
+  .footer-bottom,
+  .hero-buttons,
+  .article-card {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .article-card {
+    gap: 16px;
+  }
+
+  .hero-content {
+    gap: 32px;
+  }
+
+  .footer-bottom {
+    gap: 16px;
+  }
+
+  .side-bar {
+    display: flex;
+    flex-direction: column;
+    position: static;
+    align-self: stretch;
+  }
+
+  .hero-image,
+  .article-main,
+  .side-bar,
+  .community-left,
+  .community-right,
+  .footer-col1,
+  .footer-col2,
+  .footer-col3 {
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: auto;
+    width: 100%;
+  }
+
+  #authors .box,
+  #hero-section .box {
+    z-index: 0;
+  }
+
+  #authors .section-title,
+  #authors .container,
+  #hero-section .hero-content {
+    position: relative;
+    z-index: 1;
+  }
+
+  #authors .container {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .author-cards {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .author-card {
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: 100%;
+    width: 100%;
+  }
+
+  .hero-title {
+    font-size: 44px;
+  }
+
+  .section-header h2,
+  .section-title h3 {
+    font-size: 30px;
+  }
+
+  .hero-desc {
+    font-size: 18px;
+    max-width: none;
+  }
+
+  .btn {
+    text-align: center;
+  }
+
+  .article-img,
+  .article-img img {
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: auto;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .footer-legal {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+  }
+
+  .p-32 {
+    padding: 20px;
+  }
+
+  .section-title {
+    padding-inline: 16px;
+  }
+
+  .benefit-icon {
+    flex-shrink: 0;
+  }
+
+  .reviewer-info img {
+    width: 48px;
+  }
+}
+
+/* 
+ Below 600px screens
+ */
+
+@media screen and (max-width: 600px) {
+  .section-padding-block {
+    padding-block: 55px;
+  }
+
+  .p-32 {
+    padding: 16px;
+  }
+
+  .hero-title {
+    font-size: 48px;
+  }
+
+  .hero-desc,
+  .section-title p,
+  .article-text,
+  .community-desc,
+  .footer-layout p {
+    font-size: 16px;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+    font-size: 16px;
+    padding: 14px 20px;
+  }
+
+  #hero-section {
+    padding-top: 110px;
+  }
+
+  .article-card .card-category {
+    display: inline-block;
+    align-self: flex-start;
+  }
+
+  .article-title {
+    font-size: 21px;
+  }
+
+  .article-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .article-meta span {
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: 100%;
+    padding-right: 0;
+    font-size: 14px;
+  }
+
+  .article-button {
+    width: 100%;
+  }
+
+  .author-card {
+    flex-basis: 100%;
+    padding: 20px;
+  }
+
+  .author-card h4 {
+    font-size: 24px;
+  }
+
+  .community-heading {
+    font-size: 26px;
+  }
+
+  .col1-header {
+    font-size: 24px;
+  }
+
+  .reviews-heading {
+    font-size: 22px;
+  }
+
+  .footer-legal {
+    gap: 12px;
+    font-size: 13px;
+  }
+
+  .footer-bottom p {
+    font-size: 13px;
+  }
+}
