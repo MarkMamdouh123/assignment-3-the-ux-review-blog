@@ -158,7 +158,6 @@ Below 1280px
   .articles-layout,
   .hero-content,
   .community-layout,
-  .footer-layout,
   .footer-bottom,
   .hero-buttons,
   .article-card {
@@ -191,13 +190,21 @@ Below 1280px
   .side-bar,
   .community-left,
   .community-right,
-  .footer-col1,
-  .footer-col2,
-  .footer-col3 {
+  .footer-col1 {
     flex-grow: 0;
     flex-shrink: 0;
     flex-basis: auto;
     width: 100%;
+  }
+
+  /* Footer: logo on the first row, the other two columns side by side */
+  .footer-layout {
+    flex-wrap: wrap;
+  }
+
+  .footer-col2,
+  .footer-col3 {
+    flex: 1;
   }
 
   #authors .box,
@@ -212,9 +219,10 @@ Below 1280px
     z-index: 1;
   }
 
+  /* Authors: keep space on the left and right */
   #authors .container {
-    width: 100%;
-    max-width: 100%;
+    width: 92%;
+    margin: 0 auto;
   }
 
   .author-cards {
@@ -358,6 +366,12 @@ Below 1280px
 
   .col1-header {
     font-size: 24px;
+  }
+
+  /* Footer: stack all columns again on phones */
+  .footer-col2,
+  .footer-col3 {
+    flex-basis: 100%;
   }
 
   .reviews-heading {
